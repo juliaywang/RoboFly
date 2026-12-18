@@ -1,2 +1,96 @@
+
 # RoboFly
-A robotic fly using ESP32s, ultrasonic distance sensors, and SG90 microservos!
+
+RoboFly is an interactive robotic fly that becomes increasingly anxious as people approach it. An ultrasonic sensor acts as its eyes, two servo motors flap its wings, and a ESP32s wirelessly communicate to control the fly and to display its anxiety level for the viewer. 
+
+Our goal is to combine 3D printing and physical computing to utilize everything we have learned in COMS3930 Creative Embedded Systems. Read more about our process here: ![Blog Post](https://app.notion.com/p/Final-Project-Robotic-Fly-43ad5c8d2dcb802d86d8eebd52f4df48?source=copy_link)
+
+![RoboFly Enclosure](docs/enclosure-preview.gif)
+
+## How does it work?
+
+- **ESP32 #1 (Fly Controller):** Reads the ultrasonic distance sensor, calculates an anxiety level from 0–100%, and controls the two servo motors. As someone approaches the fly, its wings flap faster.
+- **ESP32 #2 (Anxiety Monitor):** Receives distance and anxiety data through ESP-NOW and displays the information on its built-in screen.
+Both ESP32s are powered through USB connections to laptops in our prototype.
+
+## Materials
+
+| Component | Quantity |
+| --- | --- |
+| LilyGO TTGO T-Display ESP32 | 2 |
+| HC-SR04 ultrasonic distance sensor | 1 |
+| SG90 servo motor | 2 |
+| Breadboard | 1 |
+| Resistors | 2 |
+| Male-to-female jumper wires | 6 |
+| Male-to-male jumper wires | 8 |
+| USBC-USBC cables | 2 |
+| Custom 3D-printed enclosure | 1 |
+| Lightweight DIY wings | 2 |
+
+## Circuit Diagram
+
+![Fritzing Circuit Diagram](docs/Robotic_Fly_preview.png)
+
+[Download the editable Fritzing diagram](docs/Robotic_Fly.fzz)
+
+### More wiring resources
+
+| Component | Breadboard Hole | Connection |
+| --- | --- | --- |
+| HC-SR04 VCC | A14 | 5V |
+| HC-SR04 TRIG | A15 | GPIO 26 |
+| HC-SR04 ECHO | A16 | Voltage divider |
+| HC-SR04 GND | A17 | GND |
+| ESP32 5V | B14 | Power |
+| ESP32 GPIO 26 | B15 | TRIG |
+| ESP32 GPIO 27 | D20 | Divided ECHO |
+| ESP32 GND | B18 | Common ground |
+| ESP32 GPIO 25 | A24 | Left wing signal |
+| ESP32 GPIO 33 | A25 | Right wing signal |
+| 1 kΩ resistor | B16 to B20 | Voltage divider |
+| 1.5 kΩ resistor | C20 to E18 | Voltage divider |
+| Left servo orange | B24 | Signal |
+| Left servo brown | C18 | GND |
+| Left servo red | B26 | Power |
+| Right servo orange | B25 | Signal |
+| Right servo brown | D18 | GND |
+| Right servo red | C26 | Power |
+| Ground jumper | B17 to A18 | Common ground |
+| Power jumper | C14 to A26 | 5V |
+
+## 3D-Printed Enclosure
+
+We designed and modeled our own enclosure to house the electronics while allowing the ultrasonic sensor to function as the fly's eyes and the servo motors to move its wings: 
+- [Bottom enclosure](docs/fly-enclosure-bottom.stl)
+- [Top enclosure](docs/fly-enclosure-top.stl)
+
+### Assembly Instructions
+
+1. Download and 3D print both enclosure pieces.
+2. Assemble the circuit according to the Fritzing diagram.
+3. Position the ultrasonic sensor so that its two transducers face outward inside the enclosure.
+6. Mount the servo motors on either side of the enclosure.
+7. Attach lightweight wings to the servo horns.
+8. Secure the electronics and attach the top enclosure piece.
+
+## Software Setup
+
+### Required Software and Libraries
+
+- Arduino IDE
+- ESP32 board package by Espressif Systems
+- ESP32Servo
+- TFT_eSPI
+- ESP-NOW
+
+### Installation
+
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
+2. Install the ESP32 board package through Boards Manager.
+3. Install the required libraries through Library Manager.
+4. Configure TFT_eSPI for the LilyGO T-Display using `Setup25_TTGO_T_Display`.
+5. Connect both ESP32s to your laptop using USB cables.
+6. Upload the fly controller sketch to the first ESP32.
+7. Upload the anxiety monitor sketch to the second ESP32.
+8. Ensure that both ESP32s have matching ESP-NOW communication settings.
