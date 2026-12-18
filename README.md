@@ -3,9 +3,9 @@
 
 RoboFly is an interactive robotic fly that becomes increasingly anxious as people approach it. An ultrasonic sensor acts as its eyes, two servo motors flap its wings, and a ESP32s wirelessly communicate to control the fly and to display its anxiety level for the viewer. 
 
-Our goal is to combine 3D printing and physical computing to utilize everything we have learned in COMS3930 Creative Embedded Systems. Read more about our process here: ![Blog Post](https://app.notion.com/p/Final-Project-Robotic-Fly-43ad5c8d2dcb802d86d8eebd52f4df48?source=copy_link)
+Our goal is to combine 3D printing and physical computing to utilize everything we have learned in COMS3930 Creative Embedded Systems. Read more about our process here: [Blog Post](https://app.notion.com/p/Final-Project-Robotic-Fly-43ad5c8d2dcb802d86d8eebd52f4df48?source=copy_link)
 
-![RoboFly Enclosure](docs/enclosure-preview.gif)
+![RoboFly Enclosure](enclosure-preview.gif)
 
 ## How does it work?
 
@@ -30,9 +30,9 @@ Both ESP32s are powered through USB connections to laptops in our prototype.
 
 ## Circuit Diagram
 
-![Fritzing Circuit Diagram](docs/Robotic_Fly_preview.png)
+![Fritzing Circuit Diagram](Robotic_Fly_preview.png)
 
-[Download the editable Fritzing diagram](docs/Robotic_Fly.fzz)
+[Download the editable Fritzing diagram](Robotic_Fly.fzz)
 
 ### More wiring resources
 
@@ -62,8 +62,8 @@ Both ESP32s are powered through USB connections to laptops in our prototype.
 ## 3D-Printed Enclosure
 
 We designed and modeled our own enclosure to house the electronics while allowing the ultrasonic sensor to function as the fly's eyes and the servo motors to move its wings: 
-- [Bottom enclosure](docs/fly-enclosure-bottom.stl)
-- [Top enclosure](docs/fly-enclosure-top.stl)
+- [Bottom enclosure](fly-enclosure-bottom.stl)
+- [Top enclosure](fly-enclosure-top.stl)
 
 ### Assembly Instructions
 
