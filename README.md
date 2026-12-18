@@ -30,7 +30,7 @@ Both ESP32s are powered through USB connections to laptops in our prototype.
 
 ## Circuit Diagram
 
-![Fritzing Circuit Diagram](Robotic_Fly_preview.png)
+![Fritzing Circuit Diagram](Robotic_Fly_Preview.png)
 
 [Download the editable Fritzing diagram](Robotic_Fly.fzz)
 
