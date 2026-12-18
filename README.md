@@ -65,6 +65,17 @@ We designed and modeled our own enclosure to house the electronics while allowin
 - [Bottom enclosure](fly-enclosure-bottom.stl)
 - [Top enclosure](fly-enclosure-top.stl)
 
+## DIY Wings
+
+We created paper wings to better emulated the delicate and fluttery nature of fly wings. To make them, 
+1. Fold a piece of paper twice to create a smaller rectangle.
+2. Sketch a fly wing (about 1.5-2 inches long) and cut it out, creating four at a time. Two pieces will make one wing (one is the front and one is the back of a wing)
+- [Reference Images](fly_section_reference.png)
+- [Reference Images](fly_wing_final.png)
+3. Draw in fly wing sections and color them according to your preference.
+4. Glue the fly wings together but leave the inner section separate. This will attach to our servo horn later. 
+
+
 ### Assembly Instructions
 
 1. Download and 3D print both enclosure pieces.
