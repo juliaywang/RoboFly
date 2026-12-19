@@ -110,13 +110,19 @@ We created paper wings to better emulated the delicate and fluttery nature of fl
 
 ### Installation
 
-. Install the [Arduino IDE](https://www.arduino.cc/en/software).
-2. Install the **esp32 by Espressif Systems** board package through Boards Manager.
-3. Install the required libraries through Library Manager: **ESP32Servo** (fly) and **TFT_eSPI** (dashboard).
-4. Configure TFT_eSPI for the LilyGO T-Display by selecting `Setup25_TTGO_T_Display` in `User_Setup_Select.h`.
-5. Place each sketch in a folder with the same name, and put a copy of `fly_message.h` in both folders.
-6. Wire the sensor and servos to the fly ESP32 (see Wiring). The dashboard ESP32 needs no wiring.
-7. Connect both ESP32s to your laptop using USB cables, and set the board to **ESP32 Dev Module**.
-8. Upload the fly controller sketch (`fly_board.ino`) to the first ESP32.
-9. Upload the anxiety monitor sketch (`fly_dashboard.ino`) to the second ESP32.
-10. Ensure that both ESP32s use the same `fly_message.h`, so their ESP-NOW settings (channel 1 and packet format) match. No Wi-Fi network or password is needed.
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
+2. Install the **esp32 by Espressif Systems** board package through the Boards Manager.
+3. Install the following libraries:
+   - **ESP32Servo** — Fly controller
+   - **TFT_eSPI** — Dashboard
+4. Configure `TFT_eSPI` for the LilyGO T-Display
+5. Place each Arduino sketch in a folder with the same name:
+   - `fly_board/fly_board.ino`
+   - `fly_dashboard/fly_dashboard.ino`
+6. Place an identical copy of `fly_message.h` in both sketch folders.
+7. Wire the ultrasonic sensor and servos to the fly ESP32 according to the [Wiring](#wiring) section. 
+8. Connect both ESP32s to your laptop using USB cables.
+9. In the Arduino IDE, select Tools → Board → ESP32 Dev Module.
+10. Select the appropriate port for each ESP32 and upload the corresponding sketch:
+    - **ESP32 #1 (Fly Controller)** — `fly_board.ino`
+    - **ESP32 #2 (Anxiety Monitor)** — `fly_dashboard.ino`
