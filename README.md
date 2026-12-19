@@ -6,13 +6,14 @@ RoboFly is an interactive robotic fly that becomes increasingly anxious as peopl
 Our goal is to combine 3D printing and physical computing to utilize everything we have learned in COMS3930 Creative Embedded Systems. Read more about our process here: [Blog Post](https://app.notion.com/p/Final-Project-Robotic-Fly-43ad5c8d2dcb802d86d8eebd52f4df48?source=copy_link)
 
 ![RoboFly](RoboFly.gif)
-![Dashboard](dashboard.gif)
 
 ## How does it work?
 
 - **ESP32 #1 (Fly Controller):** Reads the ultrasonic distance sensor, calculates an anxiety level from 0–100%, and controls the two servo motors. As someone approaches the fly, its wings flap faster.
 - **ESP32 #2 (Anxiety Monitor):** Receives distance and anxiety data through ESP-NOW and displays the information on its built-in screen.
 Both ESP32s are powered through USB connections to laptops in our prototype.
+
+![Dashboard](dashboard.gif)
 
 ## Materials
 
