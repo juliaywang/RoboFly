@@ -5,7 +5,8 @@ RoboFly is an interactive robotic fly that becomes increasingly anxious as peopl
 
 Our goal is to combine 3D printing and physical computing to utilize everything we have learned in COMS3930 Creative Embedded Systems. Read more about our process here: [Blog Post](https://app.notion.com/p/Final-Project-Robotic-Fly-43ad5c8d2dcb802d86d8eebd52f4df48?source=copy_link)
 
-![RoboFly Enclosure](enclosure-preview.gif)
+![RoboFly](RoboFly.gif)
+![Dashboard](dashboard.gif)
 
 ## How does it work?
 
@@ -64,6 +65,8 @@ Both ESP32s are powered through USB connections to laptops in our prototype.
 We designed and modeled our own enclosure to house the electronics while allowing the ultrasonic sensor to function as the fly's eyes and the servo motors to move its wings: 
 - [Bottom enclosure](fly-enclosure-bottom.stl)
 - [Top enclosure](fly-enclosure-top.stl)
+
+![RoboFly Enclosure](enclosure-preview.gif)
 
 ## DIY Wings
 
