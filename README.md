@@ -126,3 +126,4 @@ We created paper wings to better emulated the delicate and fluttery nature of fl
 10. Select the appropriate port for each ESP32 and upload the corresponding sketch:
     - **ESP32 #1 (Fly Controller)** — `fly_board.ino`
     - **ESP32 #2 (Anxiety Monitor)** — `fly_dashboard.ino`
+11. Run it and have fun!
