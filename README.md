@@ -101,7 +101,7 @@ We created paper wings to better emulated the delicate and fluttery nature of fl
 
 ### Installation
 
-1. Install the [Arduino IDE](https://www.arduino.cc/en/software).
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software), ESP32 board package, and any required libraries. 
 2. Install the ESP32 board package through Boards Manager.
 3. Install the required libraries through Library Manager.
 4. Configure TFT_eSPI for the LilyGO T-Display using `Setup25_TTGO_T_Display`.
