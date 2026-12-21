@@ -73,8 +73,13 @@ Both ESP32s are powered through USB connections to laptops in our prototype.
 ## 3D-Printed Enclosure
 
 We designed and modeled our own enclosure to house the electronics while allowing the ultrasonic sensor to function as the fly's eyes and the servo motors to move its wings: 
-- [Bottom enclosure](fly-enclosure-bottom.stl)
-- [Top enclosure](fly-enclosure-top.stl)
+- [Bottom enclosure](<Fly Enclosure - Bottom Part.stl>)
+- [Top enclosure](<Fly Enclosure - Top Part.stl>)
+- Wings
+  - [Left](<Wings - Left Side.stl>)
+  - [Right](<Wings - Right Side.stl>)
+- [Stress Level Monitor enclosure bottom (2nd ESP)](<Stress Level Holder - 2nd ESP Enclosure.stl>)
+- [Stress Level Monitor enclosure top (2nd ESP)](<Stress Level Holder - 2nd ESP Lid.stl>)
 
 ![RoboFly Enclosure](enclosure-preview.gif)
 
